@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            display: flex;
+            background-color: rgba(212, 229, 233, 0.93);
+            justify-content: center;
+            padding: 150px 20px 150px 20px;
+            border: 12px double rgb(3, 16, 194);
+            box-shadow: 5px 5px 7px rgb(68, 67, 67);
+            margin: 70px 170px;
+        }
+        input[type="text"] {
+            padding: 15px;
+            border: 2px solid #0d0083;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        button {
+            border: none;
+            background-color:#01137a;
+            border-radius: 20px;
+            color: white;
+            padding: 10px 20px;
+            margin-left: 70px;
+            margin-top: 20px;
+            
+        }
+       
+        .container {
+            border: 2px solid black;
+            padding: 50px;
+
+        }
+        h2 {
+            color: blue;
+            text-shadow: 2px 1px black;
+            padding-left: 30px;
+            font-weight: bolder;
+            font-size: xx-large;
+        }
+        p {
+            font-size: x-large;
+            font-weight: 500;
+            color: #fafafd;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="container">
+        <h2>Age checker</h2>
+        <input type="text" id="age" placeholder="Input your Age"> <br>
+        <button onclick="adult()">Submit</button>
+        
+    <p id="demo"></p>
+        
+
+    <script>
+        function adult(){
+            let agevalue = document.getElementById("age").value;
+            let age = document.getElementById("demo");
+            if (agevalue === "") return;
+
+            if(agevalue < 18){
+                age.innerHTML = "You are a Minor";
+            }
+            else {
+                age.innerHTML = "You are an Adult";
+            }
+        }
+
+    </script>
+    </div>
+</body>
+</html>
